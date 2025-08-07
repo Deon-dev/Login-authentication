@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Login Authentication</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            align-items: center;
+            height: 100vh;
+            /* background-color: tomato; */
+        }
+
+        button {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="d-flex align-items-center justify-content-center ">
+
+    <div class="form-container p-3 shadow-lg">
+        <h1 class="my-3">
+            <div class="display-5">Welcome Back!!</div>
+            <div class="lead text-secondary">It's good to see you again <i class="bi bi-person-circle"></i></div>
+        </h1>
+
+        <form action="/login" id="login">
+            <div class="mb-3">
+                <label for="" class="form-label">Username</label>
+                <input type="text" id="username" class="form-control border-success shadow-sm rounded" required>
+            </div>
+            <div class="mb-3">
+                <label for="" class="form-label">Password</label>
+                <input type="password" id="password" class="form-control border-success shadow-sm rounded" required>
+            </div>
+            <button class="btn btn-primary mb-3" type="submit">Login</button>
+            <p>Don't have an account? <a href="/signup">Signup</a></p>
+        </form>
+    </div>
+
+    
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
